@@ -1,0 +1,11 @@
+# Node.js
+node_modules/
+# Secrets: only *.env.example files are committed
+*.env
+!*.env.example
+# Keys, certs, dumps, logs
+*.pem
+*.key
+*.crt
+*.sql.gz
+*.log
