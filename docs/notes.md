@@ -483,4 +483,4 @@ sudo cat > /etc/some/file <<'EOF'   # Permission denied
 - [ ] Write the `Jenkinsfile`: `pollSCM` trigger → `npm ci` → `npm test` → copy to EC2 → `pm2 restart`
 - [ ] Attach an Elastic IP so the server IP stops changing
 - [ ] HTTPS with `certbot` (needs a domain)
-- [ ] Later: automate server setup with Ansible
+- [ ] Later: automate server setup with Ansiblee
