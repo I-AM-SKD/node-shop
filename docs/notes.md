@@ -168,7 +168,7 @@ sudo pm2 startup systemd -u deploy --hp /home/deploy
 ```nginx
 server {
     listen 80;
-    server_name shop.lazyskd.com;
+    server_name shop.example.com;
 
     location / {
         proxy_pass         http://127.0.0.1:3000;
@@ -210,7 +210,7 @@ The named volume keeps jobs, plugins and settings if the container is replaced.
 
    ```bash
    sudo apt install -y certbot python3-certbot-nginx
-   sudo certbot --nginx -d shop.lazyskd.com
+   sudo certbot --nginx -d shop.example.com
    sudo certbot renew --dry-run
    ```
 

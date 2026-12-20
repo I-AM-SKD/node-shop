@@ -2,8 +2,6 @@
 
 A small Express API, tested and deployed to AWS EC2 by a Jenkins pipeline.
 
-**Live:** https://shop.lazyskd.com
-
 | Layer | Tool |
 |---|---|
 | App | Node.js 22, Express 5 |
@@ -76,7 +74,7 @@ There is no automatic rollback. If the health check fails, revert the commit and
 | `GET /health` | Status, uptime and current time |
 
 ```bash
-curl https://shop.lazyskd.com/health
+curl http://localhost:3000/health
 ```
 
 ```json
